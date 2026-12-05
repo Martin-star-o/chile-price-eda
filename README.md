@@ -7,7 +7,7 @@
 - Compare the typical price per cup of 6 coffee types.
 
 ## Files
-- [Notebook](https://github.com/USERNAME/REPOSITORY/blob/main/final_eda.ipynb)
+- [Notebook](https://github.com/Martin-star-o/chile-price-eda/blob/main/finalfinal.ipynb)
 - `studies.csv`
 - `all_tables_long.csv`
 
